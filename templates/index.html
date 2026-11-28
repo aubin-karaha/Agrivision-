@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>AgriVision</title>
+        <link rel="stylesheet" href="static/style.css">
+    </head>
+
+    <body>
+        <header><h1>🌱 AgriVision</h1><p>Weather forecast for farm planning</p></header>
+
+        <main>
+            <section>
+                <form id="form" class="controls">
+                    <input id="city" placeholder="Add a city, e.g. Kampala">
+                    <button>Add</button>
+                    <button type="button" id="clear" class="secondary">Clear all</button>
+                </form>
+                <div class="controls">
+                    <input id="search" placeholder="Filter by location or Advice...">
+                    <select id="sort">
+                        <option value="date">Date</option>
+                        <option value="city">Location</option>
+                        <option value="rain_mm">Most rain</option>
+                        <option value="max">Hottest</option>
+                        <option value="wind">Windiest</option>
+                    </select>
+                    <label><input type="checkbox" id="alerts-only">Alerts Only</label>
+                </div>
+                <p id="msg" class="msg"></p>
+                <div class="table-wrap">
+                    <table>
+                        <thead>
+                            <tr><th>Location</th><th>Date</th><th>Rain chance</th><th>Rain (mm)</th><th>Temp (°C)</th><th>Wind gusts (km/h)</th><th>Advice</th></tr>
+                        </thead>
+                        <tbody id="body"></tbody>
+                    </table>
+                </div>
+            </section>
+        </main>
+        <script src="static/app.js"></script>
+    </body>
+</html>
