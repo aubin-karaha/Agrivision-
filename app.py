@@ -43,7 +43,7 @@ def advice(rain, chance, gust, temp):
     elif gust >= 20:
         return "It is windy: Delay Spraying!", True
     if temp >= 35:
-        return "Very hot: Water crops early!", True
+        return "Very hot: Water the crops early!", True
     if rain < 1 and chance < 30:
         return "No rain expected: Good day for spraying!", False
     return "Normal conditions", False
