@@ -4,7 +4,7 @@
 AgriVision is a web application that helps farmers make better farming decisions using weather forecasts. It provides weather information and practical farming advice based on rainfall, temperature, and wind conditions.
 
 - **Website:** [https://aubinn.tech](https://aubinn.tech)
-- **Demo video:** `<https://www.loom.com/share/30605553b942417bb921766177a4a3e7>`
+- **Demo video:** `<https://drive.google.com/file/d/1igMBHo-IKTQmoWO1zV1uJ8IIe1VE8FI0/view?usp=sharing>`
 - **Repository:** `<https://github.com/aubin-karaha/Agrivision->`
 
 ## Features
